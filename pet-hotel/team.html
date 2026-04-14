@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title></title>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Reset and Base */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+    a {
+      color: #666;
+      text-decoration: none;
+      margin-right: 20px;
+    }
+    a:hover {
+      color: #ffb400;
+    }
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    /* Top Bar */
+    .bar {
+      background-color: #f7f7f7;
+      padding: 10px 0;
+      font-size: 18px;
+    }
+    .bar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .left-links a {
+      margin-right: 15px;
+    }
+
+    .search {
+      position: relative;
+
+    }
+
+    .search input {
+      border: none;
+      height: 30px;
+      background-color: transparent;
+      outline: none;
+      
+      padding-right: 30px;
+    }
+
+    .search .icon {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 18px;
+      color: #888;
+    }
+
+    /* Header */
+    .main-header {
+      background-color: #fff;
+      padding: 10px 0;
+    }
+
+    .main-header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      border-bottom: 2px groove lightgray;
+      padding-bottom: 20px;
+      
+    }
+
+    .logo img {
+      max-height: 150px;
+      margin-left: 40px;
+      padding-right: 200px;
+    }
+
+    .contact-info-row {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .contact-box {
+      font-size: 18px;
+      text-align: left;
+    }
+
+    /* Navigation */
+.nav-bar {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  width: 100%;
+}
+
+.nav-bar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  flex-wrap: wrap;
+}
+
+/* Menu */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: #666;
+  padding-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Hover & Active */
+.nav-menu li a:hover,
+.nav-menu li a.active {
+  color: #f9b200;
+  border-bottom: 2px solid #f9b200;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid #666;
+  color: #666;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  border-color: #f9b200;
+  color: #f9b200;
+  background-color: #fff8dc;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .nav-bar .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+    /* Social Icons */
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+
+    .social-icon {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 38px;
+      height: 38px;
+      border: 1.5px solid #666;
+      border-radius: 50%;
+      color: #666;
+      font-size: 16px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .social-icon:hover {
+      border-color: #f9b200;
+      color: #f9b200;
+      background-color: #fff8dc;
+    }
+
+  </style>
+</head>
+<body>
+ <!-- Top Info Bar -->
+<div class="bar">
+  <div class="container">
+    <div class="left-links">
+      <a href="#">Pet shop in Iowa</a>
+      <a href="#">How to Find Us</a>
+      <a href="feedback.html">Give Feedback</a>
+    </div>
+    <div class="search">
+      <input type="text" placeholder="Search">
+      <span class="icon"><i class="fas fa-search"></i></span>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+  <header class="main-header">
+    <div class="container">
+      <div class="logo">
+        <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/logo.png" alt="Pet Hotel Logo">
+      </div>
+      <div class="contact-info-row">
+        <div class="contact-box">
+          <strong>CALL US TODAY:</strong><br/> 8 800 269 8469
+        </div>
+        <div class="contact-box">
+          <strong>OUR LOCATION:</strong><br/> 253 Adams Ave, Iowa
+        </div>
+        <div class="contact-box">
+          <strong>OPEN HOURS:</strong><br/> Mon - Sat 8am - 6pm
+        </div>
+      </div>
+    </div>
+  </header>
+<!-- Navigation -->
+<nav class="nav-bar">
+  <div class="container" style="display:flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+    
+    <ul class="nav-menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a class="active" href="team.html">Team</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="appointment.html">Appointment</a></li>
+    </ul>
+
+    <div class="social-icons">
+      <a href="https://www.facebook.com/login.php/?lang=en-US" class="social-icon" aria-label="Facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="https://www.instagram.com/" class="social-icon" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://x.com/i/flow/login" class="social-icon" aria-label="Twitter">
+        <i class="fab fa-twitter"></i>
+      </a>
+    </div>
+
+  </div>
+</nav>
+  <section class="about">
+    <div class="about_1">
+      <h1>Team Members</h1><br>
+    </div>
+  </section>
+<section>
+  <div class="meet_our_team">
+    <div class="team_card">
+      <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2017/08/02.jpg" width="100%">
+      <h6>PET GROOMER</h6>
+      <h2>Theresa Green</h2>
+      <p><h3>Theresa is shank pig cow<br>
+      hamburger. Ground round short loin
+      <br>meatbal loin porchetta</h3></p>
+      <ul>
+      <li><ion-icon name="logo-facebook"></ion-icon></li>
+      <li><ion-icon name="logo-twitter"></ion-icon></li>
+      <li><ion-icon name="logo-youtube"></ion-icon></li><br>
+      <button>read more</button>
+    </div>
+    <div class="team_card">
+      <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2017/08/01.jpg" width="100%">
+      <h6>PET GROOMER</h6>
+      <h2>Rosie White</h2>
+      <p><h3>Theresa is shank pig cow<br>
+      hamburger. Ground round short loin
+      <br>meatbal loin porchetta </h3></p>
+      <ul>
+      <li><ion-icon name="logo-facebook"></ion-icon></li>
+      <li><ion-icon name="logo-twitter"></ion-icon></li>
+      <li><ion-icon name="logo-youtube"></ion-icon></li><br>
+      <button >read more</button>
+    </div>
+    <div class="team_card">
+      <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2017/08/03.jpg" width="100%">
+      <h6>PET GROOMER</h6>
+    <h2>Estelle Marsh</h2>
+    <p><h3>Theresa is shank pig cow<br>
+      hamburger. Ground round short loin
+      <br>meatbal loin porchetta</h3></p>
+      <ul>
+      <li><ion-icon name="logo-facebook"></ion-icon></li>
+      <li><ion-icon name="logo-twitter"></ion-icon></li>
+      <li><ion-icon name="logo-youtube"></ion-icon></li><br>
+      <button>read more</button>
+    </div>
+    <div class="team_card">
+      <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2017/08/04.jpg">
+      <h6>Rabbit groomer</h6>
+      <h2>Alberta Rogers</h2>
+      <p><h3>Alberta is sed in ribeye nisi cillum.<br> Ad leberkas labore cow, incididunt deserunt<br> cillum aute elit.</h3></p>
+      <ul>
+      <li><ion-icon name="logo-facebook"></ion-icon></li>
+      <li><ion-icon name="logo-twitter"></ion-icon></li>
+      <li><ion-icon name="logo-youtube"></ion-icon></li><br>
+      <button>read more</button>
+    </div>
+    <div class="team_card">
+      <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2017/08/05.jpg">
+      <h6>Cat GROOMER</h6>
+      <h2>Bernard Lambert</h2>
+      <p><h3>Bernard is rump laborum enim <br>magna velit ipsum boudin.<br> Short loin ipsum officia ea nisi dolor </h3></p>
+      <ul>
+      <li><ion-icon name="logo-facebook"></ion-icon></li>
+      <li><ion-icon name="logo-twitter"></ion-icon></li>
+      <li><ion-icon name="logo-youtube"></ion-icon></li><br>
+      <button >read more</button>
+    </div>
+    <div class="team_card">
+      <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2017/08/06.jpg">
+      <h6>RABBIT GROOMER</h6>
+    <h2>Frank Stephens</h2>
+    <p><h3>Frank is mollit ipsum cupidatat<br> commodo occaecat pariatur in eu<br> porchetta landjaeger turkey aliqua.</h3></p>
+      <ul>
+      <li><ion-icon name="logo-facebook"></ion-icon></li>
+      <li><ion-icon name="logo-twitter"></ion-icon></li>
+      <li><ion-icon name="logo-youtube"></ion-icon></li><br>
+      <button>read more</button>
+    </div>
+  </div>
+</section>
+<footer class="footer_page">
+  <div class="footer_logo">
+    <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/Logo2.png">
+    <p>Pork loin venison andouille filet mignon</p>
+    <p>picanha. Prosciutto brisket chuck, ham</p>
+    <p>sausage beef ribs corned.</p><br><br>
+    <h3><ion-icon name="location-outline"></ion-icon>253 Adams Ave, Iowa</h3>
+    <h3><ion-icon name="call-outline"></ion-icon> 8 800 269 8469</h3>
+    <h3><ion-icon name="mail-outline"></ion-icon> <a href=""> example@examplecom</a></h3>
+    <h3><ion-icon name="logo-edge"></ion-icon> 
+    <a href=""> www.example.com</a></h3>
+    <div class="footer_socieal_icon">
+      <ul>
+      <li><ion-icon name="logo-facebook"></ion-icon></li>
+      <li><ion-icon name="logo-twitter"></ion-icon></li>
+      <li><ion-icon name="logo-instagram"></ion-icon></li>
+    </ul>
+    </div>
+  </div>
+  <div class="footer_recent_posts">
+    <h1>Recent Posts</h1><br><br>
+    <h3><a href="">Shankle doner ribeye ham hock shank</a></h3><br>
+    <p>Veniam pastrami sirloin, andouille aliqua</p>
+    <p>consequat incididunt eu. Prosciutto pork</p>
+    <p>belly excepteur strip steak in tongue</p><br>
+    <h4>August 11, 2025</h4><br><br>
+    <h3><a href="">T-bone capicola kevin pancetta</a></h3><br>
+    <p>Fatback jerky pig sirloin. Beef landja pork</p>
+    <p>beef ribs kielbasa shoulder tongue pig</p>
+    <p>venison pork chop.</p><br>
+    <h4>August 7,2025</h4>
+  </div>
+  <div class="footer_contact_form">
+    <h1>Contact Form</h1>
+    <br><br><br>
+    <input type="text" name="" placeholder="👮🏻‍♂ Full Name"><br><br>
+    <input type="text" name="" placeholder="📩 gmail address"><br><br>
+    <input type="text" name="" placeholder="💬 massage"><br><br>
+    <button>Send Now</button>
+  </div>
+</footer>
+</main>
+</body>
+</html>

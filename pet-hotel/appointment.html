@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+	<!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<style>
+		/* Reset and Base */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+    a {
+      color: #666;
+      text-decoration: none;
+      margin-right: 20px;
+    }
+
+    a:hover {
+      color: #ffb400;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Top Bar */
+    .bar {
+      background-color: #f7f7f7;
+      padding: 10px 0;
+      font-size: 18px;
+    }
+
+    .bar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .left-links a {
+      margin-right: 15px;
+    }
+
+    .search {
+      position: relative;
+
+    }
+
+    .search input {
+      border: none;
+      height: 30px;
+      background-color: transparent;
+      outline: none;
+      
+      padding-right: 30px;
+    }
+
+    .search .icon {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 18px;
+      color: #888;
+    }
+
+    /* Header */
+    .main-header {
+      background-color: #fff;
+      padding: 10px 0;
+    }
+
+    .main-header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      border-bottom: 2px groove lightgray;
+      padding-bottom: 20px;
+      
+    }
+
+    .logo img {
+      max-height: 150px;
+      margin-left: 40px;
+      padding-right: 200px;
+    }
+
+    .contact-info-row {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .contact-box {
+      font-size: 18px;
+      text-align: left;
+    }
+
+    /* Navigation */
+.nav-bar {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  width: 100%;
+}
+
+.nav-bar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  flex-wrap: wrap;
+}
+
+/* Menu */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: #666;
+  padding-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Hover & Active */
+.nav-menu li a:hover,
+.nav-menu li a.active {
+  color: #f9b200;
+  border-bottom: 2px solid #f9b200;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid #666;
+  color: #666;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  border-color: #f9b200;
+  color: #f9b200;
+  background-color: #fff8dc;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .nav-bar .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+    /* Social Icons */
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+
+    .social-icon {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 38px;
+      height: 38px;
+      border: 1.5px solid #666;
+      border-radius: 50%;
+      color: #666;
+      font-size: 16px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .social-icon:hover {
+      border-color: #f9b200;
+      color: #f9b200;
+      background-color: #fff8dc;
+    }
+/* ===== Calendar Container ===== */
+.calendar-container{
+    width:900px;
+    margin:50px auto;
+    background:#fff;
+    padding:30px;
+    border-radius:8px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.month-title{
+    text-align:center;
+    font-size:26px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+/* ===== Calendar Table ===== */
+.calendar{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.calendar th{
+    background:#3f556b;
+    color:#fff;
+    padding:12px;
+    font-size:14px;
+}
+
+.calendar td{
+    text-align:center;
+    padding:18px;
+    border:1px solid #ddd;
+    cursor:pointer;
+    position:relative;
+    height:70px;
+    transition:0.2s;
+}
+
+.calendar td:hover{
+    background:#f1f7ff;
+}
+
+/* Selected Date Circle */
+.calendar td.selected{
+    background:#3f556b;
+    color:#fff;
+    border-radius:50%;
+}
+
+/* ===== Appointment Section ===== */
+.appointment-section{
+    margin-top:40px;
+    display:none;
+}
+
+.appointment-title{
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.highlight{
+    background:#f4b400;
+    color:#fff;
+    padding:5px 10px;
+}
+
+.appointment-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+    border-bottom:1px solid #eee;
+}
+
+.book-btn{
+    background:#f4b400;
+    border:none;
+    padding:12px 25px;
+    border-radius:25px;
+    color:#fff;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* ===== Appointment Section ===== */
+.appointment-section{
+    margin-top:40px;
+    display:none;
+}
+
+.appointment-title{
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.highlight{
+    background:#f4b400;
+    color:#fff;
+    padding:5px 10px;
+}
+
+.appointment-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+    border-bottom:1px solid #eee;
+}
+
+.book-btn{
+    background:#f4b400;
+    border:none;
+    padding:12px 25px;
+    border-radius:25px;
+    color:#fff;
+    font-weight:bold;
+    cursor:pointer;
+}
+	</style>
+</head>
+<body>
+ <!-- Top Info Bar -->
+  <div class="bar">
+    <div class="container">
+      <div class="left-links">
+        <a href="#">Pet shop in Iowa</a>
+        <a href="#">How to Find Us</a>
+        <a href="feedback.html">Give Feedback</a>
+      </div>
+      <div class="search">
+        <input type="text" placeholder="Search">
+        <span class="icon"><i class="fas fa-search"></i></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="container">
+      <div class="logo">
+        <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/logo.png" alt="Pet Hotel Logo">
+      </div>
+      <div class="contact-info-row">
+        <div class="contact-box">
+          <strong>CALL US TODAY:</strong><br/> 8 800 269 8469
+        </div>
+        <div class="contact-box">
+          <strong>OUR LOCATION:</strong><br/> 253 Adams Ave, Iowa
+        </div>
+        <div class="contact-box">
+          <strong>OPEN HOURS:</strong><br/> Mon - Sat 8am - 6pm
+        </div>
+      </div>
+    </div>
+  </header>
+
+<!-- Navigation -->
+<nav class="nav-bar">
+  <div class="container" style="display:flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+    
+    <ul class="nav-menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a class="active"  href="appointment.html">Appointment</a></li>
+    </ul>
+
+    <div class="social-icons">
+      <a href="https://www.facebook.com/login.php/?lang=en-US" class="social-icon" aria-label="Facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="https://www.instagram.com/" class="social-icon" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://x.com/i/flow/login" class="social-icon" aria-label="Twitter">
+        <i class="fab fa-twitter"></i>
+      </a>
+    </div>
+
+  </div>
+</nav>
+		<section class="about">
+			<div class="about_1">
+				<h1>Appointment</h1><br>
+			</div>
+		</section>
+		<div class="calendar-container">
+
+    <div class="month-title" id="monthYear"></div>
+
+    <table class="calendar">
+        <thead>
+            <tr>
+                <th>MON</th>
+                <th>TUE</th>
+                <th>WED</th>
+                <th>THU</th>
+                <th>FRI</th>
+                <th>SAT</th>
+                <th>SUN</th>
+            </tr>
+        </thead>
+        <tbody id="calendarBody"></tbody>
+    </table>
+
+    <!-- Appointment Section -->
+    <div class="appointment-section" id="appointmentSection">
+        <div class="appointment-title">
+            <span class="highlight">Available Appointments</span>
+            on <span id="selectedDateText"></span>
+        </div>
+
+        <div class="appointment-item">
+            <div>
+                <strong>Conference</strong><br>
+                12:20 am – 1:15 am<br>
+                1 space available
+            </div>
+            <button class="book-btn">Book Appointment</button>
+        </div>
+
+        <div class="appointment-item">
+            <div>
+                <strong>Conference</strong><br>
+                12:30 am – 12:55 am<br>
+                3 spaces available
+            </div>
+            <button class="book-btn">Book Appointment</button>
+        </div>
+
+        <div class="appointment-item">
+            <div>
+                <strong>Conference</strong><br>
+                1:00 am – 1:30 am<br>
+                1 space available
+            </div>
+            <button class="book-btn">Book Appointment</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+// ===== Settings =====
+const year = 2026;
+const month = 1; // February (0 = January)
+
+// Month Names
+const monthNames = [
+    "January","February","March","April","May","June",
+    "July","August","September","October","November","December"
+];
+
+// Set Month Title
+document.getElementById("monthYear").innerText =
+    monthNames[month] + " " + year;
+
+// Generate Calendar
+const firstDay = new Date(year, month, 1);
+const lastDate = new Date(year, month + 1, 0).getDate();
+let startDay = firstDay.getDay();
+startDay = startDay === 0 ? 6 : startDay - 1; // Convert to Monday start
+
+let calendarBody = document.getElementById("calendarBody");
+let row = document.createElement("tr");
+
+// Empty cells before first date
+for(let i=0; i<startDay; i++){
+    let cell = document.createElement("td");
+    row.appendChild(cell);
+}
+
+// Fill Dates
+for(let date=1; date<=lastDate; date++){
+
+    if(row.children.length === 7){
+        calendarBody.appendChild(row);
+        row = document.createElement("tr");
+    }
+
+    let cell = document.createElement("td");
+    cell.innerText = date;
+
+    cell.onclick = function(){
+        selectDate(this, date);
+    };
+
+    row.appendChild(cell);
+}
+
+calendarBody.appendChild(row);
+
+// Select Date Function
+function selectDate(cell, date){
+
+    // Remove previous selection
+    document.querySelectorAll(".calendar td").forEach(td=>{
+        td.classList.remove("selected");
+    });
+
+    // Highlight selected
+    cell.classList.add("selected");
+
+    // Show Appointment Section
+    document.getElementById("appointmentSection").style.display = "block";
+
+    // Update Date Text
+    document.getElementById("selectedDateText").innerText =
+        monthNames[month] + " " + date + ", " + year;
+}
+</script>
+		<footer class="footer_page">
+			<div class="footer_logo">
+				<img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/Logo2.png">
+				<p>Pork loin venison andouille filet mignon</p>
+				<p>picanha. Prosciutto brisket chuck, ham</p>
+				<p>sausage beef ribs corned.</p><br><br>
+				<h3><ion-icon name="location-outline"></ion-icon>253 Adams Ave, Iowa</h3>
+				<h3><ion-icon name="call-outline"></ion-icon> 8 800 269 8469</h3>
+				<h3><ion-icon name="mail-outline"></ion-icon> <a href=""> example@examplecom</a></h3>
+				<h3><ion-icon name="logo-edge"></ion-icon> 
+				<a href=""> www.example.com</a></h3>
+				<div class="footer_socieal_icon">
+					<ul>
+					<li><ion-icon name="logo-facebook"></ion-icon></li>
+					<li><ion-icon name="logo-twitter"></ion-icon></li>
+					<li><ion-icon name="logo-instagram"></ion-icon></li>
+				</ul>
+				</div>
+			</div>
+			<div class="footer_recent_posts">
+				<h1>Recent Posts</h1><br><br>
+				<h3><a href="">Shankle doner ribeye ham hock shank</a></h3><br>
+				<p>Veniam pastrami sirloin, andouille aliqua</p>
+				<p>consequat incididunt eu. Prosciutto pork</p>
+				<p>belly excepteur strip steak in tongue</p><br>
+				<h4>August 11, 2025</h4><br><br>
+				<h3><a href="">T-bone capicola kevin pancetta</a></h3><br>
+				<p>Fatback jerky pig sirloin. Beef landja pork</p>
+				<p>beef ribs kielbasa shoulder tongue pig</p>
+				<p>venison pork chop.</p><br>
+				<h4>August 7,2025</h4>
+			</div>
+			<div class="footer_contact_form">
+				<h1>Contact Form</h1>
+				<br><br><br>
+				<input type="text" name="" placeholder="👮🏻‍♂ Full Name"><br><br>
+				<input type="text" name="" placeholder="📩 gmail address"><br><br>
+				<input type="text" name="" placeholder="💬 massage"><br><br>
+				<button>Send Now</button>
+			</div>
+		</footer>
+	</main>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>

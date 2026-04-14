@@ -1,0 +1,1590 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Services | Pet Hotel</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* Reset and Base */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+    a {
+      color: #666;
+      text-decoration: none;
+      margin-right: 20px;
+    }
+
+    a:hover {
+      color: #ffb400;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Top Bar */
+    .bar {
+      background-color: #f7f7f7;
+      padding: 10px 0;
+      font-size: 18px;
+    }
+
+    .bar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .left-links a {
+      margin-right: 15px;
+    }
+
+    .search {
+      position: relative;
+
+    }
+
+    .search input {
+      border: none;
+      height: 30px;
+      background-color: transparent;
+      outline: none;
+      
+      padding-right: 30px;
+    }
+
+    .search .icon {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 18px;
+      color: #888;
+    }
+
+    /* Header */
+    .main-header {
+      background-color: #fff;
+      padding: 10px 0;
+    }
+
+    .main-header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      border-bottom: 2px groove lightgray;
+      padding-bottom: 20px;
+      
+    }
+
+    .logo img {
+      max-height: 150px;
+      margin-left: 40px;
+    }
+
+    .contact-info-row {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .contact-box {
+      font-size: 18px;
+      text-align: left;
+    }
+
+    /* Navigation */
+.nav-bar {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  width: 100%;
+}
+
+.nav-bar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  flex-wrap: wrap;
+}
+
+/* Menu */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: #666;
+  padding-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Hover & Active */
+.nav-menu li a:hover,
+.nav-menu li a.active {
+  color: #f9b200;
+  border-bottom: 2px solid #f9b200;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid #666;
+  color: #666;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  border-color: #f9b200;
+  color: #f9b200;
+  background-color: #fff8dc;
+}
+
+/* RESPONSIVE  */
+
+@media (max-width: 768px) {
+  .nav-bar .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+    /* Social Icons */
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+
+    .social-icon {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 38px;
+      height: 38px;
+      border: 1.5px solid #666;
+      border-radius: 50%;
+      color: #666;
+      font-size: 16px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .social-icon:hover {
+      border-color: #f9b200;
+      color: #f9b200;
+      background-color: #fff8dc;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-color: #f6a300;
+      padding: 80px 0;
+      height:700px;
+    }
+
+    .hero-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .hero .text {
+      max-width: 600px;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      color: white;
+    }
+
+    .hero h1 span {
+      display: block;
+      font-weight: 800;
+      color: white;
+    }
+
+    .hero h3 {
+      font-size: 18px;
+      font-weight: 400;
+      margin-bottom: 30px;
+      color: white;
+    }
+
+    .btn {
+      background-color: #2b3a42;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background-color: #1a262d;
+    }
+
+    .dog-img img {
+      max-width: 500px;
+      height: auto;
+      border-radius: 10px;
+      padding-bottom: 10px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .main-header .container,
+      .top-bar .container,
+      .hero-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .contact-info-row {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .hero-content {
+        gap: 30px;
+      }
+
+      .dog-img img {
+        max-width: 100%;
+      }
+
+      .nav-menu {
+        justify-content: center;
+      }
+    }
+    /* Our Mission Section */
+.mission-section {
+  padding: 60px 0;
+  background-color: #fff;
+}
+
+.mission-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.mission-image img {
+  width: 100%;
+  padding-right:30px;
+}
+
+.mission-text {
+  flex: 1 1 45%;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.mission-text h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2b3a42;
+}
+
+.mission-text h4 {
+  color: #888;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.mission-text p {
+  margin-top: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.btn-yellow {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #f9b200;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-yellow:hover {
+  background-color: #d89a00;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mission-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .mission-text,
+  .mission-image {
+    flex: 1 1 100%;
+  }
+}
+/* Appointment Section */
+.appointment-section {
+  background: url('https://tse4.mm.bing.net/th/id/OIP.KtV-wS_UXTcBm583m5Q2KQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3') no-repeat center center/cover;
+  padding: 80px 0;
+  color: #fff;
+  position: relative;
+  background-color: hsla(120, 100%, 50%, 0.6)
+}
+
+.appointment-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Left Form */
+.appointment-form {
+  flex: 1 1 48%;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.appointment-form h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.appointment-form .subtitle {
+  font-size: 16px;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group i {
+  position: absolute;
+  top: 12px;
+  left: 15px;
+  color: #999;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 12px 12px 12px 45px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #fff;
+  color: #333;
+}
+
+.input-row {
+  display: flex;
+  gap: 20px;
+}
+
+.input-row .input-group {
+  flex: 1;
+}
+
+.btn-yellow {
+  background-color: #f9b200;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  display: inline-block;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.btn-yellow:hover {
+  background-color: #d89a00;
+}
+
+/* Accordion Section */
+.appointment-info {
+  flex: 1 1 45%;
+}
+.P{
+  font-size: auto;
+  color: white;
+  font-weight: 600;
+  flex: 1 1 45%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.accordion-item {
+  background-color: rgba(0, 0, 0, 0.6);
+  margin-bottom: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.accordion-header {
+  padding: 20px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.accordion-header i {
+  margin-right: 10px;
+  color: #f9b200;
+}
+
+.accordion-header .toggle {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.accordion-body {
+  padding: 0 20px 20px 20px;
+  font-size: 15px;
+  color: #ddd;
+  display: none;
+}
+
+.accordion-item.active .accordion-body {
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .appointment-container {
+    flex-direction: column;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+
+  .appointment-form,
+  .appointment-info {
+    width: 100%;
+  }
+}
+/* What We Do Section */
+.what-we-do {
+      background-color: #fff;
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .what-we-do h2::before {
+      content: "🐾";
+      display: block;
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .service-container {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .service-card {
+      width: 220px;
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 12px;
+      transition: transform 0.3s;
+    }
+
+    .service-card i {
+      font-size: 40px;
+      color: #f9b200;
+      margin-bottom: 20px;
+    }
+
+    .service-card h3 {
+      font-size: 25px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #2b3a42;
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: #66788a;
+      line-height: 1.4;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+    .service-card1:hover {
+      transform: translateY(-5px);
+    }
+    @media (max-width: 768px) {
+      .service-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+    .service-container .service-card:first-child,
+.service-container .service-card:last-child {
+  margin-top: 60px;
+}
+    @media (max-width: 768px) {
+  .service-container .service-card:first-child,
+  .service-container .service-card:last-child {
+    margin-top: 60px;
+  }
+}
+/* Meet Our Team Section */
+.team-section {
+  text-align: center;
+}
+
+.team-section h2::before {
+      content: "🐾";
+      display: block;
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+.team-subtitle {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #999;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+}
+
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+
+}
+
+.team-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 300px;
+  transition: transform 0.3s ease;
+  margin-left: 50px;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.team-info {
+  padding: 20px;
+}
+
+.role {
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.role.dog {
+  color: #f39c12;
+}
+.role.cat {
+  color: #f39c12;
+}
+.role.pet {
+  color: #f1c40f;
+}
+
+.team-info h3 {
+  font-size: 20px;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.team-info .description {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.team-social {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.team-social i {
+  color: #666;
+  font-size: 16px;
+  transition: color 0.3s;
+  cursor: pointer;
+}
+
+.team-social i:hover {
+  color: #f9b200;
+}
+
+.team-button {
+  background-color: #f9b200;
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.team-button:hover {
+  background-color: #d89a00;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .team-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Testimonial Section */
+.testimonial-section {
+  position: relative;
+  background: url('https://images.unsplash.com/photo-1548690312-e3b5305c7b0c') no-repeat center center/cover;
+  height: 600px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(15, 41, 65, 0.75);
+  z-index: 1;
+}
+
+.testimonial-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 2rem;
+}
+
+.section-header .paw-icon {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.section-header h2 {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.section-header .subtitle {
+  text-transform: uppercase;
+  font-size: 14px;
+  color: #ccc;
+  margin-top: 5px;
+  letter-spacing: 1px;
+}
+
+.client-image img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: 20px 0;
+  border: 4px solid white;
+}
+
+.blockquote {
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.6;
+  margin: 20px 0;
+  color: #fff;
+}
+
+.quote-icon {
+  font-size: 30px;
+  color: #ffc107;
+  vertical-align: middle;
+}
+
+.client-name {
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.client-role {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+.slider-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.slider-dots span {
+  display: inline-block;
+  width: 10px;
+  height: 3px;
+  background-color: #ccc;
+  border-radius: 5px;
+}
+
+.slider-dots .active {
+  width: auto;
+  color: white;
+  font-weight: bold;
+  background-color: transparent;
+  font-size: 20px;
+}
+.blog-section {
+      max-width: 1200px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .blog-section .icon {
+      font-size: 24px;
+      color: #f5b335;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .blog-section h2::before {
+      content: "🐾";
+      display: block;
+      font-size: 48px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .blog-section p.subtitle {
+      font-size: 14px;
+      color: #7f8c8d;
+      margin-top: 5px;
+      margin-bottom: 50px;
+      letter-spacing: 1px;
+      text-align: center;
+    }
+
+    .card-container {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+      text-align: center;
+      
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+      width: 300px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .date {
+      font-size: 12px;
+      color: #f5b335;
+      font-weight: bold;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .title {
+      font-size: 20px;
+      font-weight: 800;
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+
+    .description {
+      font-size: 14px;
+      color: #7f8c8d;
+      margin-bottom: 20px;
+    }
+
+    .read-more {
+      display: inline-block;
+      padding: 10px 25px;
+      background-color: #2c3e50;
+      color: white;
+      font-weight: bold;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .read-more:hover {
+      background-color: #34495e;
+    }
+
+    @media (max-width: 768px) {
+      .card-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+    /* Top Section */
+    .top-bar {
+      background: #f2b705; /* yellow */
+      color: white;
+      padding: 40px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top-bar h2 {
+      font-size: 28px;
+      font-weight: 600;
+    }
+
+    .top-bar p {
+      font-size: 14px;
+      margin-top: 4px;
+    }
+
+    .appointment-btn {
+      background: #2c3e50;
+      color: white;
+      padding: 12px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .appointment-btn:hover {
+      background: #1a252f;
+    }
+
+    /* Awards Section */
+    .awards {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .awards h2 {
+      font-size: 36px;
+      font-weight: 700;
+      color: #2c3e50;
+    }
+
+    
+    .awards h2::before {
+      content: "🐾";
+      display: block;
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    .awards p {
+      color: #555;
+      max-width: 700px;
+      margin: 20px auto;
+      font-size: 14px;
+    }
+    .icon1{
+      size: 28;
+    }
+    /* Logo Row */
+    .logos {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+
+    .logos img {
+      max-height: 100px;
+      opacity: 0.5;
+      transition: 0.3s;
+    }
+
+    .logos img:hover {
+      opacity: 1;
+    }
+/* Map */
+.map-container {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+}
+
+.footer_page{
+  height: auto;
+  width: 100%;
+  float: left;
+  background-image: url(https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2017/08/footer-image.jpg);
+  background-size: 100% 100%;
+  
+}
+.footer_logo{
+  height: auto;
+  width: 33.33%;
+  float: left;
+  background-color:;
+}
+.footer_logo img{
+  margin-top: 50px;
+  margin-left: 30%;
+  margin-bottom: 25px;
+}
+.footer_logo p ,h3{
+  margin-top:px;
+  text-align: center;
+  color: gray;
+}
+.footer_socieal_icon{
+  height: 50px;
+  width: 100%;
+  float: left;
+  background-color:;
+}
+.footer_socieal_icon ul li{
+  display: inline-block;
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  border: 1px solid white;
+  text-align: center;
+  font-size: 18px;
+  margin-left: 20%;
+  margin-top: 30px;
+  color: white;
+}
+.footer_socieal_icon ion-icon{
+  margin-top: 5px;
+}
+.footer_socieal_icon ion-icon:hover{
+  border: 1px solid seagreen;
+  color: seagreen;
+  border-radius: 50%;
+  height: 30px;
+  width: 30px;
+  font-size: 22px;
+  margin-top: 2px;
+}
+.footer_recent_posts{
+  height: auto;
+  width: 33.33%;
+  float: left;
+  background-color:;
+}
+.footer_recent_posts h1{
+  color: white;
+  margin-top: 70px;
+  text-align: center;
+}
+.footer_recent_posts a{
+  color: white;
+  text-align: center;
+}
+.footer_recent_posts a:hover{
+  color: yellow;
+}
+.footer_recent_posts p{
+  color: gray;
+  text-align: center;
+}
+.footer_recent_posts h4{
+  color: yellow;
+  text-align: center;
+}
+.footer_contact_form{
+  height: auto;
+  width: 33.33%;
+  float: left;
+  margin-bottom: 50px;
+  background-color: ;
+}
+.footer_contact_form h1{
+  color: white;
+  margin-top: 70px;
+  text-align: center;
+}
+.footer_contact_form input{
+  width: 80%;
+  height: 50px;
+  margin-left: 10%;
+}
+.footer_contact_form button{
+  height: 40px;
+  width: 100px;
+  background-color: yellow;
+  border: none;
+  border-radius: 50px;
+  color: white;
+  margin-top: 20px ;
+  margin-left: 43%;
+  color: gray;
+}
+.footer_contact_form button:hover{
+  background-color: gray;
+  color: white;
+}
+@media(max-width: 667px){
+  .footer_page{
+    width:100%;
+    float: left;
+  }
+  .footer_logo{
+    width:100%;
+  }
+  .footer_logo img{
+    margin-left: 40%;
+  }
+  .footer_recent_posts{
+    width:100%;
+  }
+  .footer_contact_form{
+    width:100%;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <!-- Top Info Bar -->
+  <div class="bar">
+    <div class="container">
+      <div class="left-links">
+        <a href="#">Pet shop in Iowa</a>
+        <a href="#">How to Find Us</a>
+        <a href="feedback.html">Give Feedback</a>
+      </div>
+      <div class="search">
+        <input type="text" placeholder="Search">
+        <span class="icon"><i class="fas fa-search"></i></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="container">
+      <div class="logo">
+        <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/logo.png" alt="Pet Hotel Logo">
+      </div>
+      <div class="contact-info-row">
+        <div class="contact-box">
+          <strong>CALL US TODAY:</strong><br/> 8 800 269 8469
+        </div>
+        <div class="contact-box">
+          <strong>OUR LOCATION:</strong><br/> 253 Adams Ave, Iowa
+        </div>
+        <div class="contact-box">
+          <strong>OPEN HOURS:</strong><br/> Mon - Sat 8am - 6pm
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+<!-- Navigation -->
+<nav class="nav-bar">
+  <div class="container" style="display:flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+    
+    <ul class="nav-menu">
+      <li><a class="active" href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="appointment.html">Appointment</a></li>
+    </ul>
+
+    <div class="social-icons">
+      <a href="https://www.facebook.com/login.php/?lang=en-US" class="social-icon" aria-label="Facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="https://www.instagram.com/" class="social-icon" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://x.com/i/flow/login" class="social-icon" aria-label="Twitter">
+        <i class="fab fa-twitter"></i>
+      </a>
+    </div>
+
+  </div>
+</nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content" style="display: flex;">
+      <!-- Left Text Block -->
+      <div class="text">
+        <h1>No Need To Leave <span>Pet At Home</span> Anymore!</h1>
+        <h3 style="color: white; font-weight: 400; margin-bottom: 20px;">
+          Strip steak short ribs picanha shoulder bresaola. Pork belly brisket shankle short loin.
+        </h3>
+        <a href="appointment.html" class="btn">Make an Appointment</a>
+      </div>
+
+      <!-- Right Image Block -->
+      <div class="dog-img">
+        <img src="dog.jpg" alt="Happy Dog at Pet Hotel" />
+      </div>
+    </div>
+  </section>
+  <!-- Our Mission Section -->
+<section class="mission-section">
+  <div class="container mission-container">
+    
+    <!-- Left Image -->
+    <div class="mission-image">
+      
+      <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/2photo-pots-207533-unsplash-scaled-scaled-600x600.jpg" alt="Dog reading a book">
+
+    </div>
+    
+    <!-- Right Text -->
+    <div class="mission-text">
+      <h2>🐾<br><span>Our Mission</span></h2>
+      <h4>DELIVERING THE BEST PET CARE</h4>
+      <p>
+        Do swine ipsum leberkas, chicken drumstick jerky frankfurter repreh voluptate ea t-bone lorem pork loin!
+      </p>
+      <p>
+        Capicola mollit swine aute, minim cupim frankfurter kielbasa. Chicken elit magna dolor bresaola velit. Qui est ball tip pork belly pariatur eu strip steak consequat labore aliqua salami ground round. Sint aliquip venison est shoulder swine exercitation dolor.
+      </p>
+      <a href="#" class="btn-yellow">Read More</a>
+    </div>
+
+  </div>
+</section>
+<!-- Appointment Booking Section -->
+<section class="appointment-section">
+  <div class="mission-text">
+      <h1>🐾<br>Book Mobile Grooming</h1><br>
+      <h3>Best Pet salon in iowa</h3>
+    </div>
+  <div class="container appointment-container">
+
+    <!-- Left Form -->
+    <div class="appointment-form">
+      <h2>Book Mobile Grooming</h2>
+      <p class="subtitle">BEST PET SALON IN IOWA</p>
+
+      <form>
+        <div class="input-group">
+          <i class="fas fa-user"></i>
+          <input type="text" placeholder="Full name" required>
+        </div>
+        <div class="input-group">
+          <i class="fas fa-phone-alt"></i>
+          <input type="tel" placeholder="Phone Number" required>
+        </div>
+        <div class="input-row">
+          <div class="input-group">
+            <i class="fas fa-calendar-alt"></i>
+            <input type="date" required>
+          </div>
+          <div class="input-group">
+            <i class="fas fa-clock"></i>
+            <input type="time" required>
+          </div>
+        </div>
+        <div class="input-group textarea">
+          <i class="fas fa-comment-alt"></i>
+          <textarea placeholder="Message" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn-yellow">Make an Appointment</button>
+      </form>
+    </div>
+
+    <div class="appointment-info">
+  <div class="accordion-item active">
+    <div class="accordion-header">
+      <i class="fas fa-comment-alt"></i>
+      <span class="accordion-question">Spare ribs ex pastrami bresaola proident magna?</span>
+      <span class="toggle">−</span>
+    </div>
+    <div class="accordion-body">
+      Drumstick flank pork chop pastrami tenderloin. Turkey bacon cow beef ribs salami pork loin kevin fatback alcatra shankle turducken landjaeger ground round. Jerky beef turkey.
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header">
+      <i class="fas fa-comment-alt"></i>
+      <span class="accordion-question">T-bone nulla tempor do duis jowl velit?</span>
+      <span class="toggle">+</span>
+    </div>
+    <div class="accordion-body">
+      T-bone irure pancetta do voluptate pig bacon officia nulla. Bresaola cow aliqua anim, ullamco turducken prosciutto brisket.
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header">
+      <i class="fas fa-comment-alt"></i>
+      <span class="accordion-question">Kevin turducken nulla ex consequat ullamco?</span>
+      <span class="toggle">+</span>
+    </div>
+    <div class="accordion-body">
+      Kevin velit dolore, cow fatback excepteur hamburger irure aliqua ullamco turducken landjaeger sed ad consequat meatball.
+    </div>
+  </div>
+
+  <div class="accordion-item">
+    <div class="accordion-header">
+      <i class="fas fa-comment-alt"></i>
+      <span class="accordion-question">Hamburger sed beef ribs ball tip salami?</span>
+      <span class="toggle">+</span>
+    </div>
+    <div class="accordion-body">
+      Hamburger meatloaf frankfurter sausage short ribs ball tip. Et bresaola sint irure minim pork loin drumstick deserunt.
+    </div>
+  </div>
+</div>
+</section>
+<!-- ========== WHAT WE DO SECTION START ========== -->
+  <section class="what-we-do">
+    <div class="container">
+      <h2>What We Do</h2>
+
+      <div class="service-container">
+        <div class="service-card">
+          <i class="fas fa-house-medical"></i>
+          <h3>Nail Trim & Ear<br>Cleaning</h3>
+          <p>Do swine ipsum leberkas,<br>chicken drumstick jerky</p>
+        </div>
+
+        <div class="service-card">
+          <i class="fas fa-heart"></i>
+          <h3>Combing &<br>Brushing</h3>
+          <p>Do swine ipsum leberkas,<br>chicken drumstick jerky</p>
+        </div>
+
+        <div class="service-card">
+          <i class="fas fa-paw"></i>
+          <h3>Combing &<br>Brushing</h3>
+          <p>Do swine ipsum leberkas,<br>chicken drumstick jerky</p>
+        </div>
+        <div class="service-container"> 
+        <div class="service-card">
+          <i class="fas fa-dog"></i>
+          <h3>Clipping Fur &<br>Haircut</h3>
+          <p>Do swine ipsum leberkas,<br>chicken drumstick jerky</p>
+        </div>
+        </div>
+        <img src="dog1.jpg" style="overflow:hidden ;" >
+      </div>
+
+    </div>
+  </section>
+<!-- Meet Our Team Section -->
+<section class="team-section">
+  <div class="container">
+    <h2>Meet Our Team</h2>
+    <p class="team-subtitle">Seasoned and skilled staff</p>
+
+    <div class="team-container">
+      <!-- Team Member 1 -->
+      <div class="team-card">
+       <img src="https://d2zp5xs5cp8zlg.cloudfront.net/image-39262-340.jpg" alt="Estelle Marsh">
+
+        <div class="team-info">
+          <p class="role dog">Dog Groomer</p>
+          <h3>Estelle Marsh</h3>
+          <p class="description">Estelle is biltong picanha capicola, burgdoggen spare ribs leberkas meatloaf. Pig bresaola t-bone.</p>
+          <div class="team-social">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-youtube"></i>
+          </div>
+          <button class="team-button">Read More</button>
+        </div>
+      </div>
+
+      <!-- Team Member 2 -->
+      <div class="team-card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.xamaFqRRk1sC0sFuhF7xSQHaE_?w=1600&h=1080&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Theresa Green">
+        <div class="team-info">
+          <p class="role pet">Pet Groomer</p>
+          <h3>Theresa Green</h3>
+          <p class="description">Theresa is shank pig cow hamburger. Ground round short loin meatball loin porchetta.</p>
+          <div class="team-social">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-youtube"></i>
+          </div>
+          <button class="team-button">Read More</button>
+        </div>
+      </div>
+
+      <!-- Team Member 3 -->
+      <div class="team-card">
+        <img src="https://th.bing.com/th/id/OIP.dw5WjIY1FcxdWnlqQ1zvBAHaE7?w=261&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Rosie White">
+        <div class="team-info">
+          <p class="role cat">Cat Groomer</p>
+          <h3>Rosie White</h3>
+          <p class="description">Rosie is andouille picanha ball tip boudin cow bacon chuck swine pig tri-tip biltong bresaola.</p>
+          <div class="team-social">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-youtube"></i>
+          </div>
+          <button class="team-button">Read More</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <section class="testimonial-section">
+    <div class="overlay"></div>
+    <div class="testimonial-content">
+      <div class="section-header">
+        <div class="paw-icon">🐾</div>
+        <h2>What Clients Say</h2>
+        <p class="subtitle">Because pets can not tell you their impressions</p>
+      </div>
+      <div class="client-image">
+        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Client Image">
+      </div>
+      <blockquote>
+        <span class="quote-icon">“</span>
+        With the notion of just how much pet do hate sitting in the groomer’s chair, Estelle Marsh undid it all for Enny!
+        <span class="quote-icon">”</span>
+      </blockquote>
+      <p class="client-name">Albert Schneider</p>
+      <p class="client-role">Client</p>
+      <div class="slider-dots">
+        <span></span>
+        <span></span>
+        <span class="active">03</span>
+      </div>
+    </div>
+  </section>
+  <section class="blog-section">
+    <h2 style="text-align: center;">From Our Blog</h2>
+    <p class="subtitle">OUR LATEST NEWS</p>
+
+    <div class="card-container">
+
+      <!-- Blog Card 1 -->
+      <div class="card">
+        <img src="https://d2zp5xs5cp8zlg.cloudfront.net/image-39262-340.jpg" alt="Blog 1">
+        <div class="card-content">
+          <div class="date">August 6, 2017</div>
+          <div class="title">Beef tri–tip brisket jerky boudin</div>
+          <div class="description">Fatback jerky pig sirloin. Beef landja pork beef ribs kielbasa shoulder tongue pig venison pork chop.</div>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+      </div>
+
+      <!-- Blog Card 2 -->
+      <div class="card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.xamaFqRRk1sC0sFuhF7xSQHaE_?w=1600&h=1080&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Blog 2">
+        <div class="card-content">
+          <div class="date">June 10, 2017</div>
+          <div class="title">Post With Video</div>
+          <div class="description">Salami rump meatball beef. Turducken porchetta picanha pork belly, chicken ground round tri-tip.</div>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+      </div>
+
+      <!-- Blog Card 3 -->
+      <div class="card">
+        <img src="https://th.bing.com/th/id/OIP.dw5WjIY1FcxdWnlqQ1zvBAHaE7?w=261&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Blog 3">
+        <div class="card-content">
+          <div class="date">June 8, 2017</div>
+          <div class="title">Post With Small Image</div>
+          <div class="description">Stet clita kasd gubergren, no sea takimata sanctus sed diam voluptua.</div>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section class="top-bar">
+    <div>
+      <h2>A Happy Pet Behaves Happy</h2>
+      <p>Our guests will tell you all about it in their own special way when you visit us</p>
+    </div>
+    <a href="#" class="appointment-btn">Appointment</a>
+  </section>
+
+  <!-- Awards Section -->
+  <section class="awards">
+    <h2>Our Awards</h2>
+    <p>Delivering the best pet care</p>
+    <p>Do swine ipsum leberkas, chicken drumstick jerky frankfurter reprehe</p>
+
+    <div class="logos">
+      <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/Partn1.png" alt="Pet Store">
+      <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/parrtn2.png" alt="Pet Shop">
+      <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/partn4.png" alt="Pet Grooming">
+      <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/partn5.png" alt="Hairdresser">
+      <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/partn3.png" alt="Pet Store">
+    </div>
+  </section>
+<!-- Google Map -->
+  <div class="map-container">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.9282591880553!2d-73.9818595845932!3d40.77550604162657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258b9f5d9b4a5%3A0x6e7b2c1a98c6a3b!2sCentral%20Park!5e0!3m2!1sen!2sus!4v1695090000000"
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+  </div>
+
+  <footer class="footer_page">
+      <div class="footer_logo">
+        <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/Logo2.png">
+        <p>Pork loin venison andouille filet mignon</p>
+        <p>picanha. Prosciutto brisket chuck, ham</p>
+        <p>sausage beef ribs corned.</p><br><br>
+        <h3><ion-icon name="location-outline"></ion-icon>253 Adams Ave, Iowa</h3>
+        <h3><ion-icon name="call-outline"></ion-icon> 8 800 269 8469</h3>
+        <h3><ion-icon name="mail-outline"></ion-icon> <a href=""> example@examplecom</a></h3>
+        <h3><ion-icon name="logo-edge"></ion-icon> 
+        <a href=""> www.example.com</a></h3>
+        <div class="footer_socieal_icon">
+          <ul>
+          <li><ion-icon name="logo-facebook"></ion-icon></li>
+          <li><ion-icon name="logo-twitter"></ion-icon></li>
+          <li><ion-icon name="logo-instagram"></ion-icon></li>
+        </ul>
+        </div>
+      </div>
+      <div class="footer_recent_posts">
+        <h1>Recent Posts</h1><br><br>
+        <h3><a href="">Shankle doner ribeye ham hock shank</a></h3><br>
+        <p>Veniam pastrami sirloin, andouille aliqua</p>
+        <p>consequat incididunt eu. Prosciutto pork</p>
+        <p>belly excepteur strip steak in tongue</p><br>
+        <h4>August 11, 2025</h4><br><br>
+        <h3><a href="">T-bone capicola kevin pancetta</a></h3><br>
+        <p>Fatback jerky pig sirloin. Beef landja pork</p>
+        <p>beef ribs kielbasa shoulder tongue pig</p>
+        <p>venison pork chop.</p><br>
+        <h4>August 7,2025</h4>
+      </div>
+      <div class="footer_contact_form">
+        <h1>Contact Form</h1>
+        <br><br><br>
+        <input type="text" name="" placeholder="👮🏻‍♂ Full Name"><br><br>
+        <input type="text" name="" placeholder="📩 gmail address"><br><br>
+        <input type="text" name="" placeholder="💬 massage"><br><br>
+        <button>Send Now</button>
+      </div>
+    </footer>
+
+
+</body>
+</html>

@@ -1,0 +1,570 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback – Pet Hotel</title>
+    <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+    /* Reset and Base */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+    a {
+      color: #666;
+      text-decoration: none;
+      margin-right: 20px;
+    }
+
+    a:hover {
+      color: #ffb400;
+    }
+
+     .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Top Bar */
+    .bar {
+      background-color: #f7f7f7;
+      padding: 10px 0;
+      font-size: 18px;
+    }
+
+    .bar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .left-links a {
+      margin-right: 15px;
+    }
+
+    .search {
+      position: relative;
+
+    }
+
+    .search input {
+      border: none;
+      height: 30px;
+      background-color: transparent;
+      outline: none;
+     
+      padding-right: 30px;
+    }
+
+    .search .icon {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 18px;
+      color: #888;
+    }
+
+    /* Header */
+    .main-header {
+      background-color: #fff;
+      padding: 10px 0;
+    }
+
+    .main-header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      border-bottom: 2px groove lightgray;
+      padding-bottom: 20px;
+      
+    }
+
+    .logo img {
+      max-height: 150px;
+      margin-left: 40px;
+    }
+
+    .contact-info-row {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .contact-box {
+      font-size: 18px;
+      text-align: left;
+    }
+    /* Navigation */
+.nav-bar {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  width: 100%;
+}
+
+.nav-bar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  flex-wrap: wrap;
+}
+
+/* Menu */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: #666;
+  padding-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Hover & Active */
+.nav-menu li a:hover,
+.nav-menu li a.active {
+  color: #f9b200;
+  border-bottom: 2px solid #f9b200;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid #666;
+  color: #666;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  border-color: #f9b200;
+  color: #f9b200;
+  background-color: #fff8dc;
+}
+
+/* RESPONSIVE  */
+
+@media (max-width: 768px) {
+  .nav-bar .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+    /* Social Icons */
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+
+    .social-icon {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 38px;
+      height: 38px;
+      border: 1.5px solid #666;
+      border-radius: 50%;
+      color: #666;
+      font-size: 16px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .social-icon:hover {
+      border-color: #f9b200;
+      color: #f9b200;
+      background-color: #fff8dc;
+    }
+        .feedback-form {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 40px;
+            margin-left: 35%;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .feedback-form h2 {
+            text-align: center;
+            color: #2b3a42;
+        }
+        .feedback-form label {
+            display: block;
+            margin-top: 15px;
+            font-weight: 600;
+        }
+        .feedback-form input,
+        .feedback-form textarea,
+        .feedback-form select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .feedback-form button {
+            margin-top: 20px;
+            background: #f9b200;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+        }
+        .feedback-form button:hover {
+            background: #d89a00;
+        }
+
+        .footer_page{
+  height: auto;
+  width: 100%;
+  float: left;
+  background-image: url(https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2017/08/footer-image.jpg);
+  background-size: 100% 100%;
+ 
+}
+.footer_logo{
+  height: auto;
+  width: 33.33%;
+  float: left;
+  background-color:;
+}
+.footer_logo img{
+  margin-top: 50px;
+  margin-left: 30%;
+  margin-bottom: 25px;
+}
+.footer_logo p ,h3{
+  margin-top:px;
+  text-align: center;
+  color: gray;
+}
+.footer_socieal_icon{
+  height: 50px;
+  width: 100%;
+  float: left;
+  background-color:;
+}
+.footer_socieal_icon ul li{
+  display: inline-block;
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  border: 1px solid white;
+  text-align: center;
+  font-size: 18px;
+  margin-left: 20%;
+  margin-top: 30px;
+  color: white;
+}
+.footer_socieal_icon ion-icon{
+  margin-top: 5px;
+}
+.footer_socieal_icon ion-icon:hover{
+  border: 1px solid seagreen;
+  color: seagreen;
+  border-radius: 50%;
+  height: 30px;
+  width: 30px;
+  font-size: 22px;
+  margin-top: 2px;
+}
+.footer_recent_posts{
+  height: auto;
+  width: 33.33%;
+  float: left;
+  background-color:;
+}
+.footer_recent_posts h1{
+  color: white;
+  margin-top: 70px;
+  text-align: center;
+}
+.footer_recent_posts a{
+  color: white;
+  text-align: center;
+}
+.footer_recent_posts a:hover{
+  color: yellow;
+}
+.footer_recent_posts p{
+  color: gray;
+  text-align: center;
+}
+.footer_recent_posts h4{
+  color: yellow;
+  text-align: center;
+}
+.footer_contact_form{
+  height: auto;
+  width: 33.33%;
+  float: left;
+  margin-bottom: 50px;
+  background-color: ;
+}
+.footer_contact_form h1{
+  color: white;
+  margin-top: 70px;
+  text-align: center;
+}
+.footer_contact_form input{
+  width: 80%;
+  height: 50px;
+  margin-left: 10%;
+}
+.footer_contact_form button{
+  height: 40px;
+  width: 100px;
+  background-color: yellow;
+  border: none;
+  border-radius: 50px;
+  color: white;
+  margin-top: 20px ;
+  margin-left: 43%;
+  color: gray;
+}
+.footer_contact_form button:hover{
+  background-color: gray;
+  color: white;
+}
+@media(max-width: 667px){
+  .footer_page{
+    width:100%;
+    float: left;
+  }
+  .footer_logo{
+    width:100%;
+  }
+  .footer_logo img{
+    margin-left: 40%;
+  }
+  .footer_recent_posts{
+    width:100%;
+  }
+  .footer_contact_form{
+    width:100%;
+  }
+}
+    </style>
+</head>
+<body>
+<!-- Top Info Bar -->
+<div class="bar">
+    <div class="container">
+      <div class="left-links">
+        <a href="#">Pet shop in Iowa</a>
+        <a href="#">How to Find Us</a>
+        <a href="feedback.html">Give Feedback</a>
+      </div>
+      <div class="search">
+        <input type="text" placeholder="Search">
+        <span class="icon"><i class="fas fa-search"></i></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="container">
+      <div class="logo">
+        <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/logo.png" alt="Pet Hotel Logo">
+      </div>
+      <div class="contact-info-row">
+        <div class="contact-box">
+          <strong>CALL US TODAY:</strong><br/> 8 800 269 8469
+        </div>
+        <div class="contact-box">
+          <strong>OUR LOCATION:</strong><br/> 253 Adams Ave, Iowa
+        </div>
+        <div class="contact-box">
+          <strong>OPEN HOURS:</strong><br/> Mon - Sat 8am - 6pm
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+<nav class="nav-bar">
+  <div class="container" style="display:flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+    
+    <ul class="nav-menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="appointment.html">Appointment</a></li>
+    </ul>
+
+    <div class="social-icons">
+      <a href="https://www.facebook.com/login.php/?lang=en-US" class="social-icon" aria-label="Facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="https://www.instagram.com/" class="social-icon" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://x.com/i/flow/login" class="social-icon" aria-label="Twitter">
+        <i class="fab fa-twitter"></i>
+      </a>
+    </div>
+
+  </div>
+</nav>
+
+<div class="feedback-form">
+    <h2>🐾 We Value Your Feedback</h2>
+    <form action="submit_feedback.php" method="POST">
+        <label for="name">Full Name *</label>
+        <input type="text" name="name" required placeholder="Enter your Name">
+
+        <label for="email">Email *</label>
+        <input type="email" name="email" required placeholder="Enter Email">
+
+        <label for="Mobile">Mobile No*</label>
+        <input type="text" name="mobile" placeholder="Enter mobile no" required>
+
+        <label for="rating">How would you rate us?</label>
+        <select id="rating" name="rating" required>
+            <option value="">Select rating</option>
+            <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+            <option value="4">⭐⭐⭐⭐ Good</option>
+            <option value="3">⭐⭐⭐ Okay</option>
+            <option value="2">⭐⭐ Not great</option>
+            <option value="1">⭐ Poor</option>
+        </select>
+
+
+        <label for="comments">Your Comments *</label>
+        <textarea id="comments" name="comments" rows="5" required></textarea>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+</div>
+
+<footer class="footer_page">
+      <div class="footer_logo">
+        <img src="https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/Logo2.png">
+        <p>Pork loin venison andouille filet mignon</p>
+        <p>picanha. Prosciutto brisket chuck, ham</p>
+        <p>sausage beef ribs corned.</p><br><br>
+        <h3><ion-icon name="location-outline"></ion-icon>253 Adams Ave, Iowa</h3>
+        <h3><ion-icon name="call-outline"></ion-icon> 8 800 269 8469</h3>
+        <h3><ion-icon name="mail-outline"></ion-icon> <a href=""> example@examplecom</a></h3>
+        <h3><ion-icon name="logo-edge"></ion-icon> 
+        <a href=""> www.example.com</a></h3>
+        <div class="footer_socieal_icon">
+          <ul>
+          <li><ion-icon name="logo-facebook"></ion-icon></li>
+          <li><ion-icon name="logo-twitter"></ion-icon></li>
+          <li><ion-icon name="logo-instagram"></ion-icon></li>
+        </ul>
+        </div>
+      </div>
+      <div class="footer_recent_posts">
+        <h1>Recent Posts</h1><br><br>
+        <h3><a href="">Shankle doner ribeye ham hock shank</a></h3><br>
+        <p>Veniam pastrami sirloin, andouille aliqua</p>
+        <p>consequat incididunt eu. Prosciutto pork</p>
+        <p>belly excepteur strip steak in tongue</p><br>
+        <h4>August 11, 2025</h4><br><br>
+      </div>
+      <div class="footer_contact_form">
+        <h1>Contact Form</h1>
+        <br><br><br>
+        <input type="text" name="" placeholder="👮🏻‍♂ Full Name"><br><br>
+        <input type="text" name="" placeholder="📩 gmail address"><br><br>
+        <input type="text" name="" placeholder="💬 massage"><br><br>
+        <button>Send Now</button>
+      </div>
+    </footer>
+    <script>
+  const form = document.querySelector(".feedback-form form");
+
+  form.addEventListener("submit", function(event) {
+    event.preventDefault(); // Prevent actual form submission
+
+    // Get form values
+    const name = form.name.value.trim();
+    const email = form.email.value.trim();
+    const mobile = form.mobile.value.trim();
+    const rating = form.rating.value;
+    const comments = form.comments.value.trim();
+
+    // Simple validation check
+    if (name && email && mobile && rating && comments) {
+      
+      // Create success message
+      const message = document.createElement("div");
+      message.innerHTML = "✅ Thank you for your feedback, <strong>" + name + "</strong>! 🐾";
+      message.style.marginTop = "20px";
+      message.style.padding = "10px";
+      message.style.backgroundColor = "#d4edda";
+      message.style.color = "#155724";
+      message.style.borderRadius = "5px";
+      message.style.textAlign = "center";
+
+      // Remove old message if exists
+      const oldMessage = document.querySelector(".success-message");
+      if (oldMessage) oldMessage.remove();
+
+      message.classList.add("success-message");
+      form.appendChild(message);
+
+      // Reset form
+      form.reset();
+    } else {
+      alert("Please fill all required fields!");
+    }
+  });
+</script>
+
+
+</body>
+</html>

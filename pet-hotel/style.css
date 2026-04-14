@@ -1,0 +1,1581 @@
+*{
+	margin: 0%;
+	padding: 0%;
+}
+.main{
+	height: auto;
+	width: 100%;
+	float: left;
+}
+.top_section{
+	height: 70px;
+	width: 100%;
+	float:left;
+	background-color: #e9e9e9;
+}
+.top_section_option{
+	height: 100%;
+	width: 60%;
+	float: left;
+}
+.top_section_option ul{
+	margin-left: 20px;
+}
+.top_section_option ul li{
+	display: inline-block;
+	font-size: 20px;
+	margin-top: 20px;
+}
+.top_section_search{
+	height: 100%;
+	width: 40%;
+	float: left;
+}
+.top_section_search input{
+	border: none;
+	height: 30px;
+	margin-top: 20px;
+	background-color: transparent;
+	margin-left: 30px;
+	outline: none;
+}
+.top_section_search button{
+	border: none;
+	background-color: transparent;
+	font-size: 22px;
+}
+@media (max-width: 667px){
+	.top_section_option{
+		width: 100%;
+	}
+	.top_section_search{
+		display: none;
+	}
+	.top_section_option ul{
+		text-align: center;
+	}
+	.top_section_option ul li{
+		font-size: 18px;
+	}
+
+}
+.top_section2{
+	height: auto;
+	width: 100%;
+	float: left;
+	background-color: ;
+}
+.logo{
+	height: auto;
+	width: 30%;
+	float: left;
+	text-align: center;
+}
+.option{
+	height: auto;
+	width: 70%;
+	float: left;
+	background-color: ;
+}
+.option1{
+	height: auto;
+	width: 33.33;
+	float: left;
+	font-size: 15px;
+	padding-top: 30px;
+	margin-left: 80px;
+}
+@media(max-width: 667px){
+	.logo{
+		width: 100%;
+		text-align: center;
+	}
+	.option1{
+		text-align:center;
+		width: 100%;
+		padding-top: 0px;
+	}
+}
+.menu{
+	height: 100px;
+	width: 100%;
+	float: left;
+	background-color:white;
+	margin-top: 20px;
+	border-top: 1px  solid gray;
+	position: sticky;
+	top: 0px;
+}
+.menu_option{
+	height: 100px;
+	width: 70%;
+	float: left;
+	background-color:;
+}
+.menu_option ul li {
+	display: inline-block;
+	font-size: 22px;
+	margin-left: 20px;
+	padding-top: 20px;
+}
+.menu_option li a:hover{
+	color: orange;
+}
+.active{
+	color: orange;
+	border-top: 2px solid yellow;
+}
+.menu_option button{
+	display: none;
+}
+.menu_option button{
+	height: 40px;
+	width: 40px;
+	 margin-left: 20px;
+	 margin-top: 20px;
+}
+.menu_icon{
+	height:100px;
+	width: 30%;
+	float: left;
+	text-align: right;
+}
+.menu_icon ul{
+	margin-right: 20px;
+}
+.menu_icon ul li{
+	display: inline-block;
+	height: 30px;
+	width: 30px;
+	border-radius: 50%;
+	border: 1px solid black;
+	text-align: center;
+	font-size: 22px;
+	margin-left: 20px;
+	margin-top: 30px;
+}
+.menu_icon ion-icon{
+	margin-top: 5px;
+}
+
+@media(max-width: 677px){
+	.menu_option{
+		width: 50%;
+	}
+	.menu_option ul li{
+		display:none;
+	}
+	.menu_option button{
+		display: inline-block;
+	}
+	.menu_icon{
+		width: 50%;
+	}
+}
+.slider{
+	height: 500px;
+	width: 100%;
+	float: left;
+	background-image: url(https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2017/06/Slide1.jpg);
+	background-size: 100% 100%;
+}
+.slider_conteant{
+	height: 100%px;
+	width: 40%;
+	float: left;
+	background-color: ;
+	margin-left: 100px;
+}
+.slider_conteant h2{
+	font-size: 60px;
+	font-weight: normal;
+	color: white;
+	margin-top: 100px;
+}
+.slider_conteant h1{
+	font-size: 50px;
+	color: white;
+}
+.slider_conteant p{
+	font-size: 20px;
+	margin-top: 30px;
+	color: white;
+}
+.slider_conteant button{
+	width: 200px;
+	height: 40px;
+	background-color: #344a5f;
+	border: none;
+	border-radius: 30%;
+	color: white;
+	margin-top: 20px;
+}
+@media(max-width: 667px){
+	.slider{
+		height: 400px;
+	}
+	.slider_conteant{
+		width: 90%;
+		margin-left: 5%;
+		text-align: center;
+	}
+	.slider_conteant h2{
+		font-size: 30px;
+	}
+	.slider_conteant h1{
+		font-size: 35;
+	}
+}
+.infomation_page{
+	height: 600px;
+	width: 100%;
+	float: left;
+	margin-top: 100px;
+}
+.img{
+	height: 500px;
+	width: 50%;
+	float: left;
+	background-image: url(https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2019/04/2photo-pots-207533-unsplash-scaled-scaled-600x600.jpg);
+	background-size: 100% 100%;
+	margin-top: 50px;
+}
+.our_mission{
+	height: 600px;
+	width: 50%;
+	float: left;
+}
+.our_mission ion-icon{
+	font-size: 30px;
+	color: yellow;
+	margin-top: 50px;
+	margin-left: 100px;
+}
+.our_mission h1{
+	font-size: 60px;
+	color: darkcyan;
+	margin-top: 25px;
+	margin-left: 100px;
+}
+.our_mission h3{
+	font-size: 25 px;
+	font-weight: normal;
+	color: gray;
+	margin-left: 100px;
+}
+.our_mission p{
+	font-size: 20 px;
+	font-weight: normal;
+	color: gray;
+	margin-left: 100px;
+	margin-top: 50px;
+}
+.our_mission button{
+	height: 60px;
+	width: 140px;
+	background-color: yellow;
+	text-align: center;
+	color: white;
+	margin-left: 100px;
+	margin-top: 50px;
+	border-radius: 40%;
+	border: none;
+}
+.our_mission button:hover{
+	background-color: gray;
+}
+@media(max-width: 667px){
+	.infomation_page{
+		height: auto;
+		float: left;
+	}
+	.img{
+		width: 100%;
+	}
+	.our_mission{
+		height:600px ;
+		width: 100%;
+		margin-right: 10px;
+	}
+	.our_mission h1{
+		margin-left: 10%;
+	}
+	.our_mission h3{
+		margin-left: 10%;
+	}
+	.our_mission p{
+		margin-left: 10%;
+	}
+	.our_mission button{
+		margin-left: 10%;
+	}
+}
+.book_mobile_dogimg{
+	height: auto;
+	width: 100%;
+	float: left;
+	background-image: url(https://tse4.mm.bing.net/th/id/OIP.8d0rIYUfyIvyth1Oko8aeQHaFs?pid=Api&P=0&h=180);
+	background-size: 100% 100%;
+	background-attachment:fixed;
+}
+.book_mobile_gromming{
+	height: auto;
+	width: 100%;
+	float: left;
+	background-color: rgba(20, 10, 100, 0.7);
+}
+.book_mobile_text{
+	height: 200px;
+	width: 100%;
+	float: left;
+	background-color:;
+}
+.book_mobile_text ion-icon{
+	font-size: 30px;
+	color: yellow;
+	margin-left: 50%;
+	margin-top: 50px;
+}
+.book_mobile_text h1{
+	font-size: 60px;
+	color: white;
+	text-align: center;
+}
+.book_mobile_text p{
+	font-size: 30px;
+	color: gray;
+	text-align: center;
+	font-weight: normal;
+}
+.book_mobile_form{
+	height: auto;
+	width: 50%;
+	float: left;
+	margin-top: 50px;
+	background-color: ;
+	margin-bottom: 50px;
+}
+.book_mobile_form input{
+	margin-left: 10%;
+	font-size: 20px;
+	border: none;
+	border-radius: 10px;
+}
+.book_mobile_form button{
+	height: 50px;
+	width: 200px;
+	float: left;
+	font-size: 20px;
+	background-color: yellow;
+	color: white;
+	margin-left: 35%;
+	margin-top: 30px;
+	border: none;
+	border-radius: 20px;
+}
+.book_mobile_form button:hover{
+	background-color: gray;
+}
+.book_mobile_summery{
+	height: auto;
+	width: 50%;
+	float: left;
+	margin-top: 50px;
+	background-color:;
+	margin-bottom: 50px;
+}
+.book_mobile_summery summary{
+	height: 40px;
+	width: 80%;
+	background-color: gray;
+	margin-left: 10%;
+	margin-top: 50px;
+	border: none;
+	border-radius: 20px;
+	text-align: center;
+	font-size: 25px;
+	color: white;
+}
+.book_mobile_summery summary:hover{
+	background-color: yellow;
+	color: black;
+}
+.book_mobile_summery p{
+	font-size: 20px;
+	margin-left: 15%;
+	margin-top: 10px;
+	color: white;
+	text-align: center;
+}
+@media(max-width: 667px){
+	.book_mobile_gromming{
+		width: 100%;
+		float: left;
+	}
+	.book_mobile_text{
+		width: 100%;
+	}
+	.book_mobile_form{
+		width: 100%;
+	}
+	.book_mobile_form input{
+		width: 80%;
+	}
+	.book_mobile_summery{
+		width: 100%;
+	}
+	.book_mobile_summery summary{
+		font-size: 20px;
+		height: 50px;
+	}
+}
+.what_we_do{
+	height: auto;
+	width: 100%;
+	float: left;
+	background-color:;
+}
+.what_we_text{
+	height: 150px;
+	width: 100%;
+	float: left;
+	background-color:;
+}
+.what_we_text ion-icon{
+	font-size: 30px;
+	color: yellow;
+	margin-left: 50%;
+	margin-top: 50px;
+}
+.what_we_text h1{
+	font-size: 50px;
+	text-align: center;
+	color: gray;
+}
+.what_do_cart1{
+	height: 450px;
+	width: 25%;
+	float: left;
+	background-color:;
+}
+.what_do_cart1 img{
+	margin-top:40%;
+	margin-left: 35%;
+}
+.what_do_cart1 h2{
+	font-size: 30px;
+	text-align: center;
+	color: darkolivegreen;
+	margin-top: 25px;
+}
+.what_do_cart1 p{
+	font-size: 15px;
+	text-align: center;
+	color: gray;
+	margin-top: 25px;
+}
+.what_do_cart2{
+	height: 450px;
+	width: 25%;
+	float: left;
+	background-color:;
+}
+.what_do_cart2 img{
+	margin-top:20%;
+	margin-left: 35%;
+}
+.what_do_cart2 h2{
+	font-size: 30px;
+	text-align: center;
+	color: darkolivegreen;
+	margin-top: 25px;
+}
+.what_do_cart2 p{
+	font-size: 15px;
+	text-align: center;
+	color: gray;
+	margin-top: 25px;
+}
+.what_do_dogimg{
+	height: 400px;
+	width: 100%;
+	float: left;
+	background-image: url(https://www.newburytoday.co.uk/_media/img/2XBSMPR6G1AL7XW2U0Y3.jpg);
+	background-size: 100% 100%;
+}
+@media(max-width: 667px){
+	.what_we_do{
+		width: 100%;
+		float: left;
+	}
+	.what_we_text{
+		width: 100%;
+	}
+	.what_do_cart1{
+		width: 100%;
+	}
+	.what_do_cart1 img{
+		margin-left:40% ;
+		margin-top: 10%;
+	}
+	.what_do_cart2{
+		width: 100%;
+	}
+	.what_do_cart2 img{
+		margin-left:40% ;
+		margin-top: 10%;
+	}
+	.what_do_dogimg{
+		display: none;
+	}
+}
+.meet_our_team{
+	height:auto;
+	width: 100%;
+	float: left;
+	background-color:;
+}
+.meet_our_team_text{
+	height: 200px;
+	width: 100%;
+	float: left;
+	background-color:;
+}
+.meet_our_team_text ion-icon{
+	font-size: 30px;
+	color: gray;
+	margin-top: 50px;
+	margin-left: 50%;
+}
+.meet_our_team_text h1{
+	font-size: 50px;
+	color: gray;
+	text-align: center;
+}
+.meet_our_team_text p{
+	font-size: 25px;
+	color: violet;
+	text-align: center;
+}
+.team_card{
+	height:auto;
+	width: 30%;
+	float: left;
+	background-color: white;
+	margin-left: 2.5%;
+	box-shadow: 0px 0px 1px 0px gray;
+}
+.team_card h6{
+	color: yellow;
+	text-align: center;
+	margin-top: 25px;
+}
+.team_card h2{
+	color: gray;
+	text-align: center;
+}
+.team_card h2:hover{
+	color: yellow;
+}
+.team_card h3{
+	text-align: center;
+	color: violet;
+	margin-top: 20px;
+}
+.team_card ul li{
+	display: inline-block;
+	width: 0px;
+	text-align: center center;
+	margin-top: 20px;
+	margin-left: 100px;
+}
+.team_card button{
+	height: 40px;
+	width: 100px;
+	background-color: yellow;
+	margin-top: 25px;
+	margin-left: 40%;
+	color: white;
+	border: none;
+	border-radius: 20px;
+	margin-bottom: 25px;
+}
+.team_card button:hover{
+	background-color: gray;
+}
+@media(max-width: 667px){
+	.meet_our_team{
+		width: 100%;
+		float: left;
+	}
+	.meet_our_team_text{
+		width: 100%;
+	}
+	.team_card{
+		width: 90%;
+		margin-left: 5%;
+	}
+	.team_card ul{
+		margin-left: 100px;
+	}
+	.team_card button{
+		margin-left: 30%;
+	}
+}
+.what_client_say{
+	height: auto;
+	width: 100%;
+	float: left;
+	background-image: url(https://tse4.mm.bing.net/th/id/OIP.-L5jsWYPOlSBlabgulN0iAHaEK?pid=Api&P=0&h=180);
+	background-size: 100% 100%;
+	background-attachment: fixed;
+}
+.client_say{
+	height: auto;
+	width: 100%;
+	float: left;
+	background-color: rgba(15, 77, 146, 0.8);
+}
+.client_say_text{
+	height: 200px;
+	width: 100%;
+	float: left;
+}
+.client_say_text ion-icon{
+	color: yellow;
+	font-size: 30px;
+	margin-top: 50px;
+	margin-left: 48%;
+}
+.client_say_text h1{
+	font-size: 60px;
+	text-align: center;
+	color: white;
+}
+.client_say_text p{
+	font-size: 25px;
+	color: gray;
+	text-align: center;
+}
+.client_say_img_text{
+	height: auto;
+	width: 100%;
+	float: left;
+	background-color: ;
+}
+.client_say_img_text img{
+	border: none;
+	border-radius: 50%;
+	margin-top: 50px;
+	margin-left: 43%;
+}
+.client_say_img_text p{
+	font-size: 20px;
+	text-align: center;
+	color: white;
+	margin-top: 25px;
+}
+.client_say_img_text h1{
+	font-size: 50px;
+	color: white;
+	text-align: center;
+	margin-top: 25px;
+}
+.client_say_img_text h3{
+	font-size: 20px;
+	color:white;
+	text-align: center;
+	margin-top: 15px;
+}
+@media(max-width: 667px){
+	.client_say{
+		width: 100%;
+		float: left;
+	}
+	.client_say_text{
+		width: 100%;
+	}	
+	.client_say_img_text{
+		width: 100%;
+	}
+	.client_say_img_text img{
+		margin-left: 35%;
+	}
+	.client_say_img_text p{
+		text-align: center;
+		font-size: 30px;
+	}
+}
+.for_our_blog{
+	height:auto;
+	width: 100%;
+	float: left;
+	background-color:;
+}
+.for_our_blog_text{
+	height: 200px;
+	width: 100%;
+	float: left;
+	background-color:;
+}
+.for_our_blog_text ion-icon{
+	font-size: 30px;
+	color: yellow;
+	margin-top: 50px;
+	margin-left: 50%;
+}
+.for_our_blog_text h1{
+	font-size: 50px;
+	color: gray;
+	text-align: center;
+}
+.for_our_blog_text p{
+	font-size: 25px;
+	color: violet;
+	text-align: center;
+}
+.blog_card{
+	height:auto;
+	width: 30%;
+	float: left;
+	background-color: white;
+	margin-left: 2.5%;
+	box-shadow: 0px 0px 1px 0px gray;
+}
+.blog_card h6{
+	color: yellow;
+	text-align: center;
+	margin-top: 25px;
+}
+.blog_card h2{
+	color: gray;
+	text-align: center;
+}
+.blog_card h2:hover{
+	color: yellow;
+}
+.blog_card h3{
+	text-align: center;
+	color: violet;
+	margin-top: 20px;
+}
+.blog_card ul li{
+	display: inline-block;
+	width: 0px;
+	text-align: center center;
+	margin-top: 20px;
+	margin-left: 100px;
+}
+.blog_card button{
+	height: 40px;
+	width: 100px;
+	background-color: yellow;
+	margin-top: 25px;
+	margin-left: 40%;
+	color: white;
+	border: none;
+	border-radius: 20px;
+	margin-bottom: 25px;
+}
+.blog_card button:hover{
+	background-color: gray;
+}
+@media(max-width: 667px){
+	.for_out_blog{
+		width: 100%;
+		float: left;
+	}
+	.for_our_blog_text{
+		width: 100%;
+	}
+	.blog_card{
+		width: 90%;
+		margin-left: 5%;
+	}
+	.blog_card ul{
+		margin-left: 100px;
+	}
+	.blog_card button{
+		margin-left: 40%;
+	}
+}
+.a_happy_pet{
+	height: 150px;
+	width: 70%;
+	float: left;
+	background-color: yellow;
+}
+.a_happy_pet h1{
+	font-size: 50px;
+	color: white;
+	margin-top: 25px;
+	margin-left: 10%;
+}
+.a_happy_pet h3{
+	font-size: 25px;
+	color: gray;
+	margin-left: 10%;
+}
+.appointment{
+	height: 150px;
+	width: 30%;
+	float: left;
+	background-color: yellow;
+}
+.appointment button{
+	height: 40px;
+	width: 200px;
+	float: left;
+	background-color: gray;
+	color: white;
+	border: none;
+	border-radius: 50px;
+	margin-top: 50px;
+	margin-left: 40%;
+}
+.appointment button:hover{
+	background-color: lavender;
+	color: black;
+}
+@media(max-width: 667px){
+	.a_happy_pet{
+		width: 100%;
+		float: left;
+	}
+	.a_happy_pet h1{
+		font-size: 40px;
+		margin-left: 5%;
+	}
+	.a_happy_pet h3{
+		font-size: 25px;
+		margin-left: 5%;
+	}
+	.appointment{
+		width: 100%;
+		height: auto;
+	}
+	.appointment button{
+		margin-left: 5%;
+		margin-top: 20px;
+		margin-bottom: 20px;
+	}
+}
+.our_awards{
+	height: auto;
+	width: 100%;
+	float: left;
+	background-color: ;
+}
+.our_awards_text{
+	height: 300px;
+	width: 100%;
+	float: left;
+}
+.our_awards_text ion-icon{
+	font-size: 30px;
+	color: yellow;
+	margin-left: 48%;
+	margin-top: 50px;
+}
+.our_awards_text h1{
+	font-size: 50px;
+	color: gray;
+	text-align: center;
+}
+.our_awards_text h3{
+	font-size: 25px;
+	color: gray;
+	text-align: center;
+}
+.our_awards_text p{
+	font-size: 25px;
+	color: gray;
+	text-align: center;
+	margin-top: 50px;
+}
+.our_awards_img{
+	height: 100px;
+	width: 100%;
+	float: left;
+	display: slider_conteant;
+}
+.our_awards_img img{
+	margin-left: 8%;
+	margin-top: 50px;
+	margin-bottom: 50px;
+}
+.our_awards_img img:hover{
+	background-color: honeydew;
+	border-radius: 50%;
+}
+@media(max-width: 667px){
+	.our_awards{
+		width: 100%;
+		float: left;
+	}
+	.our_awards_text{
+		width: 100%;
+	}
+	.our_awards_text p{
+		font-size: 19px;
+	}
+	.our_awards_img{
+		width: 100%;
+	}
+	.our_awards_img img{
+		width: 90px;
+		margin-left: 4%;
+	}
+}
+.map{
+	height: 300px;
+	width: 100%;
+	float: left;
+	margin-top: 200px;
+}
+@media(max-width: 667px){
+	.map{
+		width: 100%;
+		float: left;
+	}
+}
+.about{
+	height: 300px;
+	width: 100%;
+	float: left;
+	background-image: url(http://2.bp.blogspot.com/-F7nf-gBRWv4/Uj_ztbmo9lI/AAAAAAAAFwU/D_NRsx_lBEY/s1600/Cute-Dog.jpg);
+	background-size: 100% 100%;
+}
+.about_1{
+	height: 300px;
+	width: 100%;
+	float: left;
+	background-color: rgba(60, 116, 148, 0.8);
+}
+.about_1 h1{
+	font-size: 60px;
+	color: yellow;
+	margin-top: 70px;
+	text-align: center;	
+}
+.about_1 p{
+	text-align: center;
+	color: white;
+	font-size: 30px;
+}
+.about_1 a{
+	color: white;
+}
+.about_1  a:hover{
+	color: yellow;
+}
+
+@media(max-width: 677px){
+	.about{
+		width: 100%;
+		float: left;
+	}
+	.about_1{
+		width: 100%;
+	}
+}
+.our_salon{
+	height: auto;
+	width: 100%;
+	float: left;
+	background-color:;
+}
+.our_salon_text{
+	height: 300px;
+	width: 100%;
+	float: left;
+	background-color:;
+}
+.our_salon_text ion-icon{
+	font-size: 30px;
+	color: yellow;
+	margin-top: 50px;
+	margin-left: 48%;
+}
+.our_salon_text h1{
+	font-size: 60px;
+	color: gray;
+	text-align: center;
+}
+.our_salon_text p{
+	font-size:30px;
+	color: gray;
+	text-align: center;
+}
+.our_salon_dogimg{
+	height: 400px;
+	width: 50%;
+	float: left;
+	background-color:;
+}
+.our_salon_dogimg img{
+	height: 100%;
+	width: 100%;
+}
+.our_salon_wikipidia1{
+	height: 400px;
+	width: 50%;
+	float: left;
+	background-color:;
+}
+.our_salon_wikipidia1 p{
+	color: gray;
+	margin-left: 10%;
+}
+.our_salon_wikipidia1 ul{
+	color: gray;
+	margin-left: 12%;
+}
+@media(max-width: 667px){
+	.our_salon{
+		width: 100%;
+		float: left;
+	}
+	.our_salon_text{
+		width: 100%;
+	}
+	.our_salon_dogimg{
+		width: 100%;
+	}
+	.our_salon_wikipidia1{
+		width: 100%;
+	}
+}
+.blog_pet{
+	height: 500px;
+	width: 80%;
+	float: left;
+	background-image: url(https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2017/08/01-1.jpg);
+	background-size: 100% 100%;
+	margin-top: 50px;
+	margin-left: 10%;
+	
+}
+.blog_pet1{
+	height:100%;
+	width: 100%;
+	float: left;
+	background-color: rgba(60, 116, 148, 0.3);
+	
+}
+.blog_pet1 p{
+	font-size: 80px;
+	color:white;
+	text-align: center;
+	margin-top: 15%;
+}
+.blog_pet1 h1{
+	font-size: 60px;
+	color: white;
+	text-align: center;	
+}
+@media(max-width: 667px){
+	.blog_pet{
+		width: 80%;
+		float: left;
+		margin-left: 10%;
+	}
+	.blog_pet1{
+		width: 100%;
+	}
+}
+.blog_get_in_touch{
+	height: auto;
+	width: 40%;
+	float: left;
+}
+.get_in_touch{
+	height: 300px;
+	width: 100%;
+	float: left;
+}
+.get_in_touch h1{
+	color: gray;
+	margin-top: 50px;
+	margin-left: 5%;
+}
+.button1{
+	height: 50px;
+	width: 100%;
+	float: left;
+	margin-top: 5px;
+}
+.button2{
+	height: 50px;
+	width: 20%;
+	float: left;
+}
+.button2 button{
+	height: 50px;
+	width: 50px;
+	background-color: blue;
+	float: right;
+	margin-right: 5px;
+	color: white;
+}
+.button3{
+	height: 50px;
+	width: 80%;
+	float: left;
+}
+.button3 button{
+	height: 50px;
+	width: 50%;
+	background-color: blue;
+	float: left;
+	color: white;
+}
+.news_letter{
+	height: 200px;
+	width: 100%;
+	float: left;
+}
+.news_letter h1{
+	color: gray;
+	margin-left: 5%;
+	margin-top: 50px;
+}
+.news_letter input{
+	height: 40px;
+	width: 400px;
+	margin-top: 10px;
+	margin-left: 5%;
+	border: none;
+	border-radius: 10px;
+	text-align: center;
+	box-shadow: 0px 0px 1px 0px gray;
+}
+.recent_post{
+	height: 400px;
+	width: 100%;
+	float: left;
+}
+.recent_post h1{
+	color: gray;
+	margin-top: 50px;
+	margin-left: 5%;
+}
+.post1{
+	height: 100px;
+	width: 100%;
+	float: left;
+	margin-top: 5px;
+}
+.post2{
+	height: 100px;
+	width: 20%;
+	float: left;
+}
+.post3{
+	height: 100px;
+	width: 80%;
+	float: left;
+}
+.post3 h4 a{
+	font-size: 20px;
+	color: gray;
+	margin-top: 50px;
+	margin-left: 5%;
+}
+.post3 h4 a:hover{
+	color: yellow;
+}
+.post3 p{
+	text-align: center;
+	color: yellow;
+	margin-top: 10px;
+}
+.search_on_website{
+	height: 200px;
+	width: 100%;
+	float: left;
+}
+.search_on_website h1{
+	color: gray;
+	margin-top: 50px;
+	margin-left: 5%;
+}
+.search_on_website input{
+	height: 40px;
+	width: 300px;
+	border: none;
+	margin-left: 5%;
+	box-shadow: 0px 0px 2px 1px gray;
+}
+
+
+
+
+.blog_img_iframe{
+	height: auto;
+	width: 60%;
+	float: left;
+}
+.blog_img_iframe1{
+	height: auto;
+	width: 80%;
+	float: left;
+	margin-top: 30px;
+	margin-left: 10%;
+	box-shadow: 0px 0px 2px 0px white;
+	margin-bottom: 30px;
+}
+.blog_img_iframe1  img{
+	height: 100%;
+	width: 100%;
+}
+.blog_img_iframe1 h4{
+	color: yellow;
+	margin-left: 5%;
+	margin-top: 10px;
+}
+.blog_img_iframe1 h1{
+	color: gray;
+	margin-left: 5%;
+	margin-top: 10px;
+}
+.blog_img_iframe1 p{
+	color: darkcyan;
+	margin-left: 5%;
+	margin-top: 10px;
+	margin-bottom: 30px;
+}
+.blog_img_iframe2{
+	height: auto;
+	width: 100%;
+	float: left;
+	border: none;
+	box-shadow: 0px 0px 2px 0px white;
+}
+.iframe2_img{
+	height:400px;
+	width: 50%;
+	float: left;
+}
+.iframe2_img img{
+	height: 100%;
+	width: 100%;
+}
+.iframe2_text{
+	height: auto;
+	width: 50%;
+	float: left;
+}
+.iframe2_text h4{
+	color: yellow;
+	margin-left: 5%;
+	margin-top: 10px;
+}
+.iframe2_text h1{
+	color: gray;
+	margin-left: 5%;
+	margin-top: 10px;
+}
+.iframe2_text p{
+	color: darkcyan;
+	margin-left: 5%;
+	margin-top: 10px;
+	margin-bottom: 50px;
+}
+@media(max-width: 667px){
+	.blog_get_in_touch{
+		width: 100%;
+		float: left;
+	}
+	.blog_img_iframe{
+		width: 100%;
+		float: left;
+	}
+	.iframe2_text{
+		width: 100%;
+	}
+	.iframe2_img{
+		width: 100%;
+	}
+	.get_in_touch{
+		width: 100%;
+	}
+}
+
+
+
+
+.contacts{
+	height: 600px;
+	width: 100%;
+	float: left;
+	background-image: url(https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2017/06/map.jpg);
+	background-size: 100% 100%;
+}
+.contacts_form{
+	height: 500px;
+	width: 60%;
+	float: left;
+	background-color: rgba(60, 116, 148, 0.8);
+	margin-top: 50px;
+	margin-left: 20%;
+}
+.contacts_form input{
+	height: 40px;
+	width: 45%;
+	margin-left: 3%;
+	margin-top: 20px;
+	border: none;
+	border-radius: 10px;
+}
+.contacts_form textarea{
+	height: 200px;
+	width: 90%;
+	margin-left: 3%;
+	border: none;
+	border-radius: 10px;
+	padding: 20px;
+}
+
+@media(max-width: 667px){
+	.contacts{
+		width: 100%;
+		float: left;
+	}
+	.contacts_form{
+		width: 80%;
+		margin-left: 10%;
+	}
+	.contacts_form input{
+		height: 40px;
+		width: 70%;
+		margin-left: 15%;
+	}
+	.contacts_form textarea{
+		height: 100px;
+		width: 60%;
+		margin-left: 15%;
+	}
+}
+.appointment_month{
+	height: 700px;
+	width: 100%;
+	float: left;
+	margin-top: 50px;
+}
+.header{
+	height: 100px;
+	width: 100%;
+	float: left;
+}
+.header h1{
+	color: gray;
+	text-align: center;
+	margin-top: 10px
+}
+.calendar {
+      width: 90%;
+      height: 600PX;
+      margin-left: 10%;
+      max-width: 80%;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .calendar-header {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      font-weight: bold;
+    }    
+ .calendar-body {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      text-align: center;
+      padding: 0px;
+      gap: px;
+    }
+.calendar-body div {
+      padding: 40px;
+      height:28PX;
+      border-radius:;
+      cursor: pointer;
+      border: 1px solid black;
+    }
+    .calendar-body h1:hover {
+      border: 2PX solid green;
+      border-radius: 50%;
+      cursor:pointer;
+    }
+    .inactive {
+      color: #bbb;
+    }
+    .active1 {
+      border: 2px solid darkgreen;
+      border-radius: 50%;
+    }
+    .active1:hover{
+    	background-color: darkgreen;
+    	color: white;
+    }
+    .Available .availabledate{
+    	display: none;
+    }
+    .Available:hover .availabledate {
+    	display: block;
+    	background-color: lightgray;
+    }
+    .calendar-body .Available{
+    	background-color: gray;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer_page{
+	height: auto;
+	width: 100%;
+	float: left;
+	background-image: url(https://webdesign-finder.com/pet-space-hotel/wp-content/uploads/2017/08/footer-image.jpg);
+	background-size: 100% 100%;
+	margin-top: 50px;
+}
+.footer_logo{
+	height: auto;
+	width: 33.33%;
+	float: left;
+	background-color:;
+}
+.footer_logo img{
+	margin-top: 50px;
+	margin-left: 30%;
+	margin-bottom: 25px;
+}
+.footer_logo p ,h3{
+	margin-top:px;
+	text-align: center;
+	color: gray;
+}
+.footer_socieal_icon{
+	height: 50px;
+	width: 100%;
+	float: left;
+	background-color:;
+}
+.footer_socieal_icon ul li{
+	display: inline-block;
+	height: 30px;
+	width: 30px;
+	border-radius: 50%;
+	border: 1px solid white;
+	text-align: center;
+	font-size: 18px;
+	margin-left: 20%;
+	margin-top: 30px;
+	color: white;
+}
+.footer_socieal_icon ion-icon{
+	margin-top: 5px;
+}
+.footer_socieal_icon ion-icon:hover{
+	border: 1px solid seagreen;
+	color: seagreen;
+	border-radius: 50%;
+	height: 30px;
+	width: 30px;
+	font-size: 22px;
+	margin-top: 2px;
+}
+.footer_recent_posts{
+	height: auto;
+	width: 33.33%;
+	float: left;
+	background-color:;
+}
+.footer_recent_posts h1{
+	color: white;
+	margin-top: 70px;
+	text-align: center;
+}
+.footer_recent_posts a{
+	color: white;
+	text-align: center;
+}
+.footer_recent_posts a:hover{
+	color: yellow;
+}
+.footer_recent_posts p{
+	color: gray;
+	text-align: center;
+}
+.footer_recent_posts h4{
+	color: yellow;
+	text-align: center;
+}
+.footer_contact_form{
+	height: auto;
+	width: 33.33%;
+	float: left;
+	margin-bottom: 50px;
+	background-color: ;
+}
+.footer_contact_form h1{
+	color: white;
+	margin-top: 70px;
+	text-align: center;
+}
+.footer_contact_form input{
+	width: 80%;
+	height: 50px;
+	margin-left: 10%;
+}
+.footer_contact_form button{
+	height: 40px;
+	width: 100px;
+	background-color: yellow;
+	border: none;
+	border-radius: 50px;
+	color: white;
+	margin-top: 20px ;
+	margin-left: 43%;
+	color: gray;
+}
+.footer_contact_form button:hover{
+	background-color: gray;
+	color: white;
+}
+@media(max-width: 667px){
+	.footer_page{
+		width:100%;
+		float: left;
+	}
+	.footer_logo{
+		width:100%;
+	}
+	.footer_logo img{
+		margin-left: 40%;
+	}
+	.footer_recent_posts{
+		width:100%;
+	}
+	.footer_contact_form{
+		width:100%;
+	}
+}
